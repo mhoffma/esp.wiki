@@ -6,6 +6,8 @@ https://github.com/firmata/protocol/blob/master/protocol.md
 
 http://www.dominicdube.com/wp-content/uploads/ProMiniPinout.png
 
+http://ww1.microchip.com/downloads/en/DeviceDoc/20001826C.pdf
+
 
 
 
