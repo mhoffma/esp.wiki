@@ -6,7 +6,11 @@ https://github.com/firmata/protocol/blob/master/protocol.md
 
 ![minipro](http://www.dominicdube.com/wp-content/uploads/ProMiniPinout.png)
 
+Connect the 5v output of mini pro, via mcp1700 found here
+
 http://ww1.microchip.com/downloads/en/DeviceDoc/20001826C.pdf
+
+driving 3.3v ESP01 connect Vin and CH_PD to 3.3v, I flashed ESP01 with custom version of micropython patch just allows programmatic disable of uart as stdout, you need to connect via webrepl of mpfshell to talk to ESP01 once you disable serial port io.
 
 pin out of ESP01:
 ![esp01](http://img12.deviantart.net/4335/i/2015/337/e/2/esp8266_esp_01_module_pinout_diagram_cheat_sheet_by_adlerweb-d9iwm7a.png)
