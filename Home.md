@@ -4,4 +4,8 @@ setup includes the use of https://github.com/wendlers/mpfshell mpfshell is an ex
 
 https://github.com/firmata/protocol/blob/master/protocol.md
 
+http://www.dominicdube.com/wp-content/uploads/ProMiniPinout.png
+
+
+
 
