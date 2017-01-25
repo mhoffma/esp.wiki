@@ -1,5 +1,7 @@
 Welcome to the esp wiki!
 
+Where to start https://docs.micropython.org/en/latest/esp8266/esp8266/tutorial/intro.html
+
 setup includes the use of https://github.com/wendlers/mpfshell mpfshell is an excellent utility that allows you to connect to the espboard using the supported websocket protocol.  My develpment uses UART(0) of ESP01 to talk to the Arduino over the network using the Firmata protocol:
 
 https://github.com/firmata/protocol/blob/master/protocol.md
