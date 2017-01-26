@@ -22,3 +22,4 @@ pin out of ESP01:
 
 
 http://www.electrodragon.com/w/ESP8266_NodeMCU_Dev_Board
+https://media.readthedocs.org/pdf/micropython-on-esp8266-workshop/latest/micropython-on-esp8266-workshop.pdf
