@@ -1,4 +1,9 @@
-Welcome to the esp wiki!
+Welcome to the esp wiki!  these are my notes.
+
+I bought these:
+https://www.amazon.com/Makerfire-ESP8266-Serial-Wireless-Transceiver/dp/B01EA3UJJ4/ref=sr_1_1?ie=UTF8&qid=1485549113&sr=8-1-spons&keywords=esp-01&psc=1
+
+https://en.wikipedia.org/wiki/ESP8266
 
 Where to start https://docs.micropython.org/en/latest/esp8266/esp8266/tutorial/intro.html
 
