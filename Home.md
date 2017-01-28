@@ -13,6 +13,15 @@ https://github.com/firmata/protocol/blob/master/protocol.md
 
 http://firmata.org/wiki/Main_Page
 
+
+NodeMCU micropython flashing notes.
+
+erase the flash
+     esptool.py --port /dev/ttyUSB0 --baud 460800 erase_flash
+
+program the fresh build or any rom image
+     esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect -fm dio 0 build/firmware-combined.bin
+
 ![minipro](http://www.dominicdube.com/wp-content/uploads/ProMiniPinout.png)
 
 Connect the 5v output of mini pro, via mcp1700 found here
