@@ -35,7 +35,9 @@ https://media.readthedocs.org/pdf/micropython-on-esp8266-workshop/latest/micropy
 NodeMCU micropython flashing notes.
 
 erase the flash
+
      esptool.py --port /dev/ttyUSB0 --baud 460800 erase_flash
 
 program the fresh build or any rom image
+
      esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect -fm dio 0 build/firmware-combined.bin
