@@ -13,6 +13,14 @@ https://github.com/firmata/protocol/blob/master/protocol.md
 
 http://firmata.org/wiki/Main_Page
 
+
+adding MQTT setup notes:
+
+MQTT is a lightweight protocol for device to device communication.  
+
+http://www.switchdoc.com/2016/02/tutorial-installing-and-testing-mosquitto-mqtt-on-raspberry-pi/
+
+
 ![esp01-programmer](https://importhack.files.wordpress.com/2014/11/esp8266-push-button-web.png)
 
 
