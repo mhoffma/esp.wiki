@@ -51,3 +51,8 @@ erase the flash
 program the fresh build or any rom image
 
      esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect -fm dio 0 build/firmware-combined.bin
+
+
+# look at
+
+https://github.com/Neon22/micropython-firmata
